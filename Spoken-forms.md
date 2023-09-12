@@ -1,0 +1,11 @@
+This is a place where people can write down alternative spoken forms for commonly used things, like punctuation.
+
+Please only add entries after you've used them for a month and are confident that they at least work well for you.
+
+* `enter`: okay
+* `backslash`: [whack](https://en.wikipedia.org/wiki/Backslash)
+* `page up`: upper
+* `page down`: downer
+* `@`: dizzy
+* `"`: inch
+* `'`: foot
