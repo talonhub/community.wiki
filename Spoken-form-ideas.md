@@ -11,6 +11,12 @@ Please only add entries after you've used them for a month and are confident tha
 * `'`: foot
 * `?`: quark
 * `_`: blank
+* `,`: drip
+* `;`: dripper
+
+## Other resources
+
+https://wiki.gpunktschmitz.com/index.php/Talon#alphabet
 
 ## Rosetta sheet
 https://docs.google.com/spreadsheets/d/1pk2gwTFbMebgYSsrxIFsZ-QvpEPWCybF8ypdeBvfBsg
