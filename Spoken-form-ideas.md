@@ -13,6 +13,7 @@ Please only add entries after you've used them for a month and are confident tha
 * `_`: blank
 * `,`: drip
 * `;`: dripper
+* `:`: stack
 
 ## Other resources
 
