@@ -14,6 +14,7 @@ Please only add entries after you've used them for a month and are confident tha
 * `,`: drip
 * `;`: dripper
 * `:`: stack
+* `undo that`: nope, nix
 
 ## Other resources
 
