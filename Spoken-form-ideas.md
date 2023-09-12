@@ -10,14 +10,23 @@ Please only add entries after you've used them for a month and are confident tha
 * `@`: dizzy
 * `"`: inch
 * `'`: foot
-* `?`: quark
-* `_`: blank
+* `?`: quark, quest
+* `_`: blank, score
 * `,`: drip
 * `;`: dripper
 * `:`: stack
 * `undo that`: nope, nix
 * `backward delete`: wipe
 * `forward delete`: wiper, wash
+* `{`: lacer
+* `}`: racer, rebrace
+* `[`: lacker
+* `]`: racker, resquare
+* `<`: langle, chomp
+* `>`: range, rechomp
+* `(`: curve
+* `)`: recurve
+* `^`: tangle
 
 ## Other resources
 
