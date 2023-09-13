@@ -18,7 +18,7 @@ Please only add entries after you've used them for a month and are confident tha
 * `:`: stack
 * `undo that`: nope, nix
 * `backward delete`: wipe
-* `forward delete`: wiper, wash, deli
+* `forward delete`: wiper, wash, deli, flick
 * `{`: lacer, lackey
 * `}`: racer, rebrace, racky
 * `[`: lacker, locker
