@@ -7,6 +7,7 @@ Please only add entries after you've used them for a month and are confident tha
 * `backslash`: [whack](https://en.wikipedia.org/wiki/Backslash), stroke
 * `page up`: upper, punk
 * `page down`: downer, scroll
+* `space`: blank, void
 * `~`: wave
 * `@`: dizzy, swirl
 * `"`: inch, double
