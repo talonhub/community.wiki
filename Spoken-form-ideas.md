@@ -9,8 +9,8 @@ Please only add entries after you've used them for a month and are confident tha
 * `page down`: downer, scroll
 * `~`: wave
 * `@`: dizzy, swirl
-* `"`: inch
-* `'`: foot, tick
+* `"`: inch, double
+* `'`: foot, tick, single
 * `?`: quark, quest
 * `_`: blank, score
 * `,`: drip
@@ -24,10 +24,18 @@ Please only add entries after you've used them for a month and are confident tha
 * `[`: lacker, locker
 * `]`: racker, rocker, resquare
 * `<`: langle, chomp
-* `>`: range, rechomp
+* `>`: rangle, rechomp
+* `^`: tangle, dagger
 * `(`: curve, lub
 * `)`: recurve, rub
-* `^`: tangle, dagger
+* `()` (user.insert_between): round
+* `[]` (user.insert_between): square
+* `{}` (user.insert_between): curly
+* `<>` (user.insert_between): diamond
+* `""` (user.insert_between): quad
+* `''` (user.insert_between): twin
+* ` `` ` (user.insert_between): ski
+* open command prompt: please
 
 ## Other resources
 
