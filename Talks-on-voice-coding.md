@@ -1,5 +1,7 @@
 This is a collection of nice talks the people have given on voice coding, both for learning and historical context. Feel free to add more -- they need not be about Talon.
 
+(Note that there's a good chance information in these might be out of date -- use the date of the talk combined with your best judgment.)
+
 ## Talon
 
 * [!!Con 2021 - Cursorless: keyboards and mice are sooo last year!!](https://www.youtube.com/watch?v=Py9xjeIhxOg) (Pokey Rule, 2021)
