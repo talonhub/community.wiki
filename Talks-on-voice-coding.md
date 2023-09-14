@@ -14,5 +14,6 @@ This is a collection of nice talks the people have given on voice coding, both f
 ## Other systems
 
 * [The Eleventh HOPE (2016): Coding by Voice with Open Source Speech Recognition](https://www.youtube.com/watch?v=YRyYIIFKsdU) (David Williams-King, 2016)
+  * Dates back to the "Dragon in a VM" days, but the speaker's enthusiasm makes this one well worth watching.
 * [Using Python to Code by Voice](https://www.youtube.com/watch?v=8SkdfdXWYaI) (Tavis Rudd, 2013)
   * Perhaps the most famous conference talk about voice programming in the last decade or so. Although most of his personal stack was never released, it served as the inspiration for many people and systems thereafter.
