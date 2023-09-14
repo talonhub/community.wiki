@@ -7,6 +7,7 @@ This is a collection of nice talks the people have given on voice coding, both f
 * [Programming language design & programming by voice! (LSD seminar)](https://www.youtube.com/watch?v=G8B71MbA9u4) (Michael Arntzenius, 2021)
   * Has some very nice conceptual background about list matching and other Talon concepts.
 * [Voice Driven Development: Who needs a keyboard anyway?](https://www.youtube.com/watch?v=YKuRkGkf5HU) (Emily Shea, 2019)
+  * Perhaps the most famous talk about Talon to date.
 
 ## Other systems
 
