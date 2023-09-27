@@ -2,11 +2,11 @@ This is a place where people can write down alternative spoken forms for commonl
 
 Please only add entries after you've used them for a month and are confident that they at least work well for you.
 
-* `enter`: okay, shock, slap
+* `enter`: okay, shock, slap, clap, send
 * `tab`: swing
 * `backslash`: [whack](https://en.wikipedia.org/wiki/Backslash), stroke
-* `page up`: upper, punk
-* `page down`: downer, scroll
+* `page up`: upper, punk, dusk
+* `page down`: downer, scroll, dawn
 * `space`: blank, void
 * `~`: wave
 * `@`: dizzy, swirl
@@ -15,11 +15,11 @@ Please only add entries after you've used them for a month and are confident tha
 * `?`: quark, quest
 * `_`: blank, score
 * `,`: drip
-* `;`: dripper, semi
+* `;`: dripper, semi, sasha
 * `:`: stack
-* `undo that`: nope, nix
+* `undo that`: nope, nix, junk
 * `backward delete`: wipe
-* `forward delete`: wiper, wash, deli, flick
+* `forward delete`: wiper, wash, deli, flick, delright
 * `{`: lacer, lackey
 * `}`: racer, rebrace, racky
 * `[`: lacker, locker
