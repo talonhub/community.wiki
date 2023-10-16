@@ -4,6 +4,7 @@ This is a collection of nice talks the people have given on voice coding, both f
 
 ## Talon
 
+* [Cursorless: A spoken language for editing code](https://www.youtube.com/watch?v=NcUJnmBqHTY) (Pokey Rule, 2023)
 * [!!Con 2021 - Cursorless: keyboards and mice are sooo last year!!](https://www.youtube.com/watch?v=Py9xjeIhxOg) (Pokey Rule, 2021)
   * Probably pretty outdated as far as Cursorless goes, but was the first public talk about it. Also, you can see what the hats originally looked like.
 * [Programming language design & programming by voice! (LSD seminar)](https://www.youtube.com/watch?v=G8B71MbA9u4) (Michael Arntzenius, 2021)
