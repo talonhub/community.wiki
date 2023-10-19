@@ -42,6 +42,8 @@ Please only add entries after you've used them for a month and are confident tha
 * open command prompt: please
 * talon sleep: drowse
 * save: okay, disk
+* control: troll, king
+* shift: ship
 
 ## Other resources
 
