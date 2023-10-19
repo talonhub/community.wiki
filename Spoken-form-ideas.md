@@ -4,7 +4,8 @@ Please only add entries after you've used them for a month and are confident tha
 
 * `enter`: okay, shock, slap, clap, send
 * `tab`: swing
-* `backslash`: [whack](https://en.wikipedia.org/wiki/Backslash), stroke
+* `backslash`: [whack](https://en.wikipedia.org/wiki/Backslash), stroke, backstroke
+* `slash`: stroke
 * `page up`: upper, punk, dusk
 * `page down`: downer, scroll, dawn
 * `space`: blank, void, ace, ta, pad
@@ -17,9 +18,9 @@ Please only add entries after you've used them for a month and are confident tha
 * `,`: drip
 * `;`: dripper, semi, sasha
 * `:`: stack
-* `undo that`: nope, nix, junk
-* `backward delete`: wipe
-* `forward delete`: wiper, wash, deli, flick, delright
+* `undo that`: nope, nix, junk, blast
+* `backward delete`: wipe, scratch
+* `forward delete`: wiper, wash, deli, flick, delright, drill
 * `{`: lacer, lackey
 * `}`: racer, rebrace, racky
 * `[`: lacker, locker
@@ -27,8 +28,8 @@ Please only add entries after you've used them for a month and are confident tha
 * `<`: langle, chomp
 * `>`: rangle, rechomp
 * `^`: tangle, dagger
-* `(`: curve, lub
-* `)`: recurve, rub
+* `(`: curve, lub, lepper
+* `)`: recurve, rub, repper
 * `()` (user.insert_between): round
 * `[]` (user.insert_between): square
 * `{}` (user.insert_between): curly
