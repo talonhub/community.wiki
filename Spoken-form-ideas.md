@@ -39,7 +39,7 @@ Please only add entries after you've used them for a month and are confident tha
 * ` `` ` (user.insert_between): ski
 * open command prompt: please
 * talon sleep: drowse
-* ctrl-s: okay
+* save: okay, disk
 
 ## Other resources
 
