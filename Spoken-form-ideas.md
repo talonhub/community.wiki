@@ -13,7 +13,7 @@ Please only add entries after you've used them for a month and are confident tha
 * `@`: dizzy, swirl
 * `"`: inch, double
 * `'`: foot, tick, single
-* `?`: quark, quest, mark
+* `?`: quark, quest
 * `_`: blank, score
 * `,`: drip
 * `;`: dripper, semi, sasha
@@ -39,6 +39,7 @@ Please only add entries after you've used them for a month and are confident tha
 * ` `` ` (user.insert_between): ski
 * open command prompt: please
 * talon sleep: drowse
+* ctrl-s: okay
 
 ## Other resources
 
