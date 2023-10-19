@@ -13,7 +13,7 @@ Please only add entries after you've used them for a month and are confident tha
 * `@`: dizzy, swirl
 * `"`: inch, double
 * `'`: foot, tick, single
-* `?`: quark, quest
+* `?`: quark, quest, mark
 * `_`: blank, score
 * `,`: drip
 * `;`: dripper, semi, sasha
