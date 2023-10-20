@@ -20,7 +20,7 @@ Please only add entries after you've used them for a month and are confident tha
 * `:`: stack
 * `undo that`: nope, nix, junk, blast
 * `backward delete`: wipe, scratch
-* `forward delete`: wiper, wash, deli, flick, delright, drill, punch
+* `forward delete`: wiper, wash, deli, flick, delright, drill, punch, scrub
 * delete word left: scratcher
 * delete word right: swallow
 * `{`: lacer, lackey
@@ -40,7 +40,7 @@ Please only add entries after you've used them for a month and are confident tha
 * `''` (user.insert_between): twin
 * ` `` ` (user.insert_between): ski
 * open command prompt: please
-* talon sleep: drowse
+* talon sleep: drowse, quiet
 * save: okay, disk
 * control: troll, king
 * shift: ship
