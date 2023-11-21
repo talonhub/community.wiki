@@ -21,6 +21,10 @@ Please only add entries after you've used them for a month and are confident tha
 * `undo that`: nope, nix, junk, blast
 * `backward delete`: wipe, scratch
 * `forward delete`: wiper, wash, deli, flick, delright, drill, punch, scrub
+* go word left: drain, before
+* go word right: step, after
+* go left: tug, left
+* go right: push, right
 * delete word left: scratcher
 * delete word right: swallow
 * `{`: lacer, lackey
