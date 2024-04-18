@@ -52,6 +52,7 @@ Please only add entries after you've used them for a month and are confident tha
 ## Other resources
 
 https://wiki.gpunktschmitz.com/index.php/Talon#alphabet
+[Alternative terse edit vocabulary](https://github.com/jaresty/mac-dotfiles/blob/master/talon-settings/edit.talon)
 
 ## Rosetta sheet
 https://docs.google.com/spreadsheets/d/1pk2gwTFbMebgYSsrxIFsZ-QvpEPWCybF8ypdeBvfBsg
