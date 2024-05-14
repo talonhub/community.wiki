@@ -3,7 +3,7 @@ This is a place where people can write down alternative spoken forms for commonl
 Please only add entries after you've used them for a month and are confident that they at least work well for you.
 
 * `enter`: okay, shock, slap, clap, send
-* `tab`: swing
+* `tab`: swing, spit
 * `backslash`: [whack](https://en.wikipedia.org/wiki/Backslash), stroke, backstroke
 * `slash`: stroke
 * `page up`: upper, punk, dusk
@@ -17,7 +17,7 @@ Please only add entries after you've used them for a month and are confident tha
 * `_`: blank, score
 * `,`: drip
 * `;`: dripper, semi, sasha
-* `:`: stack
+* `:`: stack, deckle
 * `undo that`: nope, nix, junk, blast
 * `backward delete`: wipe, scratch
 * `forward delete`: wiper, wash, deli, flick, delright, drill, punch, scrub
@@ -25,7 +25,7 @@ Please only add entries after you've used them for a month and are confident tha
 * go word right: step, after
 * go left: tug, left
 * go right: push, right
-* delete word left: scratcher
+* delete word left: scratcher, span
 * delete word right: swallow
 * `{`: lacer, lackey
 * `}`: racer, rebrace, racky
@@ -44,10 +44,10 @@ Please only add entries after you've used them for a month and are confident tha
 * `''` (user.insert_between): twin
 * ` `` ` (user.insert_between): ski
 * open command prompt: please
-* talon sleep: drowse, quiet
+* talon sleep: drowse, quiet, snooze
 * save: okay, disk
 * control: troll, king
-* shift: ship
+* shift: ship, shin
 
 ## Other resources
 
