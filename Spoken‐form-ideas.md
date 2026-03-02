@@ -38,11 +38,11 @@ Please only add entries after you've used them for a month and are confident tha
 * `delete word right`: swallow
 * `select all`: saul (sounds like "it's all..." before correction)
 * `{`: lacer, lackey, brace
-* `}`: racer, racky, clace, rebrace
+* `}`: racer, racky, clace (= closing brace), rebrace
 * `[`: lacker, locker, brack
 * `]`: racker, rocker, clack, resquare
-* `<`: langle, chomp
-* `>`: rangle, rechomp
+* `<`: langle, chomp, angle
+* `>`: rangle, rechomp, clangle
 * `^`: tangle, dagger
 * `(`: curve, lub, lepper, pa*ren*
 * `)`: recurve, rub, repper, clo*ren*
